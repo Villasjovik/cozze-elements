@@ -69,9 +69,13 @@ new IntersectionObserver(([e]) => { seen = e.isIntersecting; }).observe(canvas);
 
 await load(START); draw();
 requestAnimationFrame(move);
-const order = [...Array(COUNT).keys()].sort((a, b) => (a % 8 ? 1 : 0) - (b % 8 ? 1 : 0) || a - b);
-let next = 0;
-await Promise.all(Array.from({ length: 12 }, async () => {
-  while (next < order.length) { const i = order[next++]; if (!frames[i]) await load(i); }
+// Load in the order the sweep needs them, and start moving as soon as there is a lead.
+const order = [...Array(COUNT).keys()].slice(START).concat([...Array(START).keys()].reverse());
+let next = 0, done = 0;
+await Promise.all(Array.from({ length: 16 }, async () => {
+  while (next < order.length) {
+    const i = order[next++];
+    if (!frames[i]) await load(i);
+    if (++done === 48) tour.ready = true;
+  }
 }));
-tour.ready = true;
