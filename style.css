@@ -21,14 +21,14 @@ canvas:active{cursor:grabbing}
 .awning{position:absolute;z-index:2;inset:0 0 auto;height:4.2cqh;background:linear-gradient(#b9ac97,#d8cdba 60%,#c6b9a4);box-shadow:0 1.4cqh 3cqh #2b352f40}
 .wall .title{top:11%}
 .wall .title p{color:#36423a}
-.deck{position:absolute;inset:auto 0 0;height:29%;background:linear-gradient(#5f5a5040,transparent 22%),repeating-linear-gradient(#b4aca0 0 3.1cqh,#8f887d 3.1cqh 3.4cqh)}
-.run{--w:min(74cqw,122cqh);position:absolute;z-index:2;left:50%;bottom:4cqh;translate:-50% 0;width:var(--w);mix-blend-mode:multiply}
+.deck{position:absolute;inset:auto 0 0;height:22.5%;background:linear-gradient(#4d483f73,transparent 26%),repeating-linear-gradient(#b7afa3 0 3.6cqh,#a69e92 3.6cqh 3.8cqh)}
+.run{--w:min(74cqw,122cqh);position:absolute;z-index:2;left:50%;bottom:4cqh;translate:-50% 0;width:var(--w)}
 .run img{display:block;width:100%;height:auto;margin-bottom:calc(var(--w)*-.06)}
 .run figcaption{display:grid;grid-template-columns:32.2fr 25.8fr 32fr;margin:0 5.2% 0 4.8%;gap:0;position:relative}
 .run figcaption div{padding:.55em 0 0;text-align:center;font-size:clamp(13px,2.1cqh,21px);line-height:1.3;border-top:1.5px solid #14231a;margin-right:8px}
 .run figcaption div:last-child{margin-right:0}
 .run b{display:block;font-weight:500}
-.run figcaption span{color:#26302a}
+.run figcaption span{color:#1d2821}
 
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:0;background:#111}
 .pair figure{position:relative;overflow:hidden}
